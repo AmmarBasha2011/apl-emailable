@@ -1,0 +1,20 @@
+{
+  "name": "emailable",
+  "package": "emailable",
+  "version": "1.0.0",
+  "title": "مكتبة emailable للغة APL",
+  "description": "مكتبة emailable للغة APL. كلمات عربية للغة APL تلف حزمة emailable.",
+  "entry": "emailable_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "emailable"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "emailable"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-emailable"
+}
