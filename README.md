@@ -1,3 +1,5 @@
+Last updated: 2026-12-12
+
 # مكتبة emailable للغة APL
 
 مكتبة emailable للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `emailable`.
